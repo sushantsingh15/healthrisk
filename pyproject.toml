@@ -11,7 +11,10 @@ requires-python = ">=3.9"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
-    { name = "Sushant Kumar Singh" },
+    { name = "Sushant Kumar Singh", email = "sushantsingh15@gmail.com" },
+]
+maintainers = [
+    { name = "Sushant Kumar Singh", email = "sushantsingh15@gmail.com" },
 ]
 keywords = [
     "health risk assessment",

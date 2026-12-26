@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Singh
     given-names: Sushant Kumar
+    email: sushantsingh15@gmail.com
 repository-code: "https://github.com/sushantsingh15/healthrisk"
 license: MIT
 version: 0.1.0
