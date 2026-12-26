@@ -1,7 +1,7 @@
 # healthrisk
 
 [![tests](https://github.com/sushantsingh15/healthrisk/actions/workflows/tests.yml/badge.svg)](https://github.com/sushantsingh15/healthrisk/actions/workflows/tests.yml)
-[![Python](https://img.shields.io/badge/python-3.9%20to%203.13-blue)](https://pypi.org/project/healthrisk/)
+[![Python](https://img.shields.io/badge/python-3.10%20to%203.13-blue)](https://pypi.org/project/healthrisk/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 Human health risk assessment for contaminated water, in Python.

@@ -189,7 +189,8 @@ def hazard_index(quotients=None, *, intakes=None, contaminants=None):
                 f"Got {len(intakes)} intakes but {len(contaminants)} contaminants."
             )
         quotients = [
-            hazard_quotient(i, contaminant=c) for i, c in zip(intakes, contaminants)
+            hazard_quotient(i, contaminant=c)
+            for i, c in zip(intakes, contaminants, strict=True)
         ]
     if quotients is None:
         raise ValueError("Give quotients, or intakes with contaminants.")

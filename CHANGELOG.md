@@ -23,6 +23,11 @@ First release.
 - Published datasets from Singh and Ghosh (2012) and Singh et al. (2014).
 - Validation suite reproducing all three published result tables.
 
+### Changed
+- Minimum supported Python is now 3.10. Python 3.9 reached end of life in
+  October 2025 and is no longer security supported, and current numpy and
+  pandas releases have dropped it.
+
 ### Fixed
 - Loading a bundled dataset raised `TypeError` on Python 3.9 and 3.10. The
   `healthrisk.data` directory has no `__init__.py`, so its module spec origin
