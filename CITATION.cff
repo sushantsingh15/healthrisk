@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Singh
     given-names: Sushant Kumar
-repository-code: "https://github.com/REPLACE_ME/healthrisk"
+repository-code: "https://github.com/sushantsingh15/healthrisk"
 license: MIT
 version: 0.1.0
 date-released: "2026-12-26"
