@@ -19,7 +19,7 @@ contamination and associated health risks in Bihar, India.
 
 from __future__ import annotations
 
-from importlib import resources
+from pathlib import Path
 
 import pandas as pd
 
@@ -51,10 +51,23 @@ _FILES = {
 }
 
 
+#: Directory holding the bundled CSV files.
+#:
+#: Resolved from this module's own location rather than through
+#: importlib.resources, because importlib.resources.files() raises on
+#: Python 3.9 and 3.10 for a package installed in editable mode, which is how
+#: the test suite and continuous integration install it.
+_DATA_DIR = Path(__file__).resolve().parent / "data"
+
+
 def _read(key: str) -> pd.DataFrame:
-    path = resources.files("healthrisk.data").joinpath(_FILES[key])
-    with resources.as_file(path) as f:
-        return pd.read_csv(f)
+    path = _DATA_DIR / _FILES[key]
+    if not path.is_file():
+        raise FileNotFoundError(
+            f"Bundled dataset {_FILES[key]!r} is missing from {_DATA_DIR}. "
+            "The package data may not have been installed; reinstall healthrisk."
+        )
+    return pd.read_csv(path)
 
 
 def list_datasets() -> list:

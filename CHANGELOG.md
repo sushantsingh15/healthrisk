@@ -23,6 +23,13 @@ First release.
 - Published datasets from Singh and Ghosh (2012) and Singh et al. (2014).
 - Validation suite reproducing all three published result tables.
 
+### Fixed
+- Loading a bundled dataset raised `TypeError` on Python 3.9 and 3.10. The
+  `healthrisk.data` directory has no `__init__.py`, so its module spec origin
+  is `None` and `importlib.resources.files()` fails on those versions. The
+  data files are now located from the module path instead. Found by the test
+  matrix before release.
+
 ### Notes
 - The CDI formula printed in Singh et al. (2014) multiplies by body weight.
   The published tables divide, as does Singh and Ghosh (2012). This package
