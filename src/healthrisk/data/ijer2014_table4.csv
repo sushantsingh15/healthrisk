@@ -1,0 +1,17 @@
+district,village,village_code,age_group,age_mid,body_weight,concentration,ingestion_rate,total_dose,cdi,hazard_quotient,cancer_risk_per_1000,population_surveyed
+Vaishali,Chaukia,VRSCh,5-10,7.5,10,15,2.0,0.030,0.003,10.0,5,105
+Vaishali,Chaukia,VRSCh,11-20,15,70,15,4.8,0.072,0.001,3.43,2,55
+Vaishali,Chaukia,VRSCh,21-40,30,70,15,5.6,0.084,0.001,4.00,2,93
+Vaishali,Chaukia,VRSCh,40+,50,70,15,5.8,0.087,0.001,4.14,2,28
+Vaishali,Terahrasiya,VHTT,5-10,7.5,10,4,2.4,0.010,0.001,3.20,1,110
+Vaishali,Terahrasiya,VHTT,11-20,15,70,4,5.0,0.020,0.000,0.95,0,56
+Vaishali,Terahrasiya,VHTT,21-40,30,70,4,5.2,0.021,0.000,0.99,0,83
+Vaishali,Terahrasiya,VHTT,40+,50,70,4,5.5,0.022,0.000,1.05,0,34
+Bhagalpur,Masharu,BSMMu,5-10,7.5,10,57,2.1,0.121,0.012,40.5,18,48
+Bhagalpur,Masharu,BSMMu,11-20,15,70,57,5.3,0.304,0.004,14.5,7,32
+Bhagalpur,Masharu,BSMMu,21-40,30,70,57,5.7,0.328,0.005,15.6,5,55
+Bhagalpur,Masharu,BSMMu,40+,50,70,57,6.3,0.360,0.005,17.1,8,24
+Bhagalpur,Mamalkha,BSMMa,5-10,7.5,10,42,2.2,0.092,0.009,30.8,14,31
+Bhagalpur,Mamalkha,BSMMa,11-20,15,70,42,5.6,0.235,0.003,11.2,5,27
+Bhagalpur,Mamalkha,BSMMa,21-40,30,70,42,5.4,0.227,0.003,10.8,5,57
+Bhagalpur,Mamalkha,BSMMa,40+,50,70,42,5.2,0.218,0.003,10.4,5,31

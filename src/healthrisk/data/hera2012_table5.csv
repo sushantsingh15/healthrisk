@@ -1,0 +1,9 @@
+project_area,people_surveyed,n,age_group,concentration,ingestion_rate,body_weight,total_dose,cdi,cancer_risk,hazard_quotient,cancer_risk_per_1000
+Rampur Diara,Children,55,5-10,52,2.7,10,0.14,0.014,0.021,46.4,21
+Rampur Diara,Youth,60,11-20,52,5.5,70,0.28,0.004,0.006,13.6,6
+Rampur Diara,Adults,80,21-40,52,6.3,70,0.33,0.005,0.007,15.7,7
+Rampur Diara,Elderly,69,40+,52,6.5,70,0.34,0.005,0.007,16.1,7
+Haldichapra,Children,40,5-10,231,2.8,10,0.66,0.066,0.099,219.4,99
+Haldichapra,Youth,63,11-20,231,5.9,70,1.37,0.020,0.029,65.4,29
+Haldichapra,Adults,75,21-40,231,6.5,70,1.50,0.022,0.032,71.7,32
+Haldichapra,Elderly,44,40+,231,6.9,70,1.59,0.023,0.034,75.9,34

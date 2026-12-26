@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "healthrisk: USEPA human health risk assessment for contaminated water"
+message: "If you use this software, please cite both the software and the two source papers listed under references."
+type: software
+authors:
+  - family-names: Singh
+    given-names: Sushant Kumar
+repository-code: "https://github.com/REPLACE_ME/healthrisk"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-26"
+keywords:
+  - health risk assessment
+  - arsenic
+  - groundwater
+  - hazard quotient
+  - cancer risk
+  - USEPA
+references:
+  - type: article
+    title: "Health risk assessment due to groundwater arsenic contamination: children are at high risk"
+    authors:
+      - family-names: Singh
+        given-names: Sushant Kumar
+      - family-names: Ghosh
+        given-names: Ashok Kumar
+    journal: "Human and Ecological Risk Assessment"
+    volume: 18
+    issue: 4
+    start: 751
+    end: 766
+    year: 2012
+    doi: "10.1080/10807039.2012.688700"
+  - type: article
+    title: "Groundwater arsenic contamination and associated health risks in Bihar, India"
+    authors:
+      - family-names: Singh
+        given-names: Sushant Kumar
+      - family-names: Ghosh
+        given-names: Ashok Kumar
+    journal: "International Journal of Environmental Research"
+    volume: 8
+    issue: 1
+    start: 49
+    end: 60
+    year: 2014
