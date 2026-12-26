@@ -3,6 +3,7 @@
 [![tests](https://github.com/sushantsingh15/healthrisk/actions/workflows/tests.yml/badge.svg)](https://github.com/sushantsingh15/healthrisk/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/python-3.10%20to%203.13-blue)](https://pypi.org/project/healthrisk/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25659017.svg)](https://doi.org/10.5281/zenodo.25659017)
 
 Human health risk assessment for contaminated water, in Python.
 
@@ -226,8 +227,34 @@ Supplemental Guidance for Dermal Risk Assessment*. EPA/540/R/99/005.
 
 ## Citing
 
-If this package supports published work, please cite the two papers above
-alongside the software.
+If this package supports published work, please cite the software and the two
+papers above.
+
+Software:
+
+> Singh, S. K. (2026). *healthrisk: USEPA human health risk assessment for
+> contaminated water* (version 0.1.0) [Computer software].
+> doi:10.5281/zenodo.25659017
+
+BibTeX:
+
+```bibtex
+@software{singh_healthrisk_2026,
+  author  = {Singh, Sushant Kumar},
+  title   = {healthrisk: USEPA human health risk assessment for contaminated water},
+  year    = {2026},
+  version = {0.1.0},
+  doi     = {10.5281/zenodo.25659017},
+  url     = {https://github.com/sushantsingh15/healthrisk}
+}
+```
+
+The DOI above is the concept DOI. It always resolves to the newest release,
+so a reference using it stays valid. Version 0.1.0 also has a DOI of its own,
+10.5281/zenodo.25659018, for when you need to pin the exact version used.
+
+GitHub also builds a citation from `CITATION.cff`. Click **Cite this
+repository** on the repository page.
 
 ## Licence
 

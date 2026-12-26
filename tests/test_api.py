@@ -283,3 +283,23 @@ def test_unknown_table_name():
 def test_public_api_is_importable():
     for name in hr.__all__:
         assert hasattr(hr, name), name
+
+
+# ---------------------------------------------------------------- packaging
+
+
+def test_version_matches_the_packaging_metadata():
+    """__version__ and the installed distribution must not drift apart.
+
+    A mismatch here means a release would be tagged one version and published
+    as another, which cannot be undone on PyPI.
+    """
+    from importlib.metadata import version
+
+    assert hr.__version__ == version("healthrisk")
+
+
+def test_version_is_a_plain_release_number():
+    parts = hr.__version__.split(".")
+    assert len(parts) == 3, hr.__version__
+    assert all(p.isdigit() for p in parts), hr.__version__

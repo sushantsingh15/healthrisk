@@ -6,6 +6,14 @@ authors:
   - family-names: Singh
     given-names: Sushant Kumar
     email: sushantsingh15@gmail.com
+doi: "10.5281/zenodo.25659017"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25659017"
+    description: "Concept DOI, always resolves to the latest version"
+  - type: doi
+    value: "10.5281/zenodo.25659018"
+    description: "DOI for version 0.1.0"
 repository-code: "https://github.com/sushantsingh15/healthrisk"
 license: MIT
 version: 0.1.0
