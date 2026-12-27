@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Singh
     given-names: Sushant Kumar
+    orcid: "https://orcid.org/0000-0001-6065-6050"
     email: sushantsingh15@gmail.com
 doi: "10.5281/zenodo.25659017"
 identifiers:
